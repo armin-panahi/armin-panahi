@@ -37,7 +37,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=35&text=Back-End&fontSize=20&fontColor=F8F8FF&animation=twinkling&color=0:0D1117,100:0D1117"/>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,mysql,nosql" />
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,mysql,nginx" />
 </p>
 
 <!-- <img src="https://capsule-render.vercel.app/api?type=waving&height=35&text=Database&fontSize=20&fontColor=F8F8FF&animation=twinkling&color=0:0D1117,100:0D1117"/> -->
@@ -49,7 +49,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=35&text=Tools&fontSize=20&fontColor=F8F8FF&animation=twinkling&color=0:0D1117,100:0D1117"/>
 
 <p>
-<img src="https://skillicons.dev/icons?i=vite,wordpress,git,github,vscode,pycharm,clion,webstorm,figma,postman,npm,linux,docker" />
+<img src="https://skillicons.dev/icons?i=vite,wordpress,git,github,gitlab,vscode,pycharm,clion,webstorm,figma,postman,npm,linux,docker" />
 </p>
 
 </div>
